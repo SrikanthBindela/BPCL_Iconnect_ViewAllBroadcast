@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "bpcl-iconnect-view-all-broadcast-client-side-solution",
+    "id": "5e10ba47-37f4-4be1-9d54-86cc4d6cd73f",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.21.1"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "BPCL-Iconnect-ViewAllBroadcast description"
+      },
+      "longDescription": {
+        "default": "BPCL-Iconnect-ViewAllBroadcast description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "bpcl-iconnect-view-all-broadcast Feature",
+        "description": "The feature that activates elements of the bpcl-iconnect-view-all-broadcast solution.",
+        "id": "e0c0bac7-e8e1-4929-a9dc-62d0e1eefca8",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/bpcl-iconnect-view-all-broadcast.sppkg"
+  }
+}

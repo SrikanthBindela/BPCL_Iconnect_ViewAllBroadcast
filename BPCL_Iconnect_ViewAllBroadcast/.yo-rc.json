@@ -1,0 +1,18 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "22.22.0",
+    "sdksVersions": {},
+    "version": "1.21.1",
+    "libraryName": "bpcl-iconnect-view-all-broadcast",
+    "libraryId": "5e10ba47-37f4-4be1-9d54-86cc4d6cd73f",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "BPCL-Iconnect-ViewAllBroadcast",
+    "solutionShortDescription": "BPCL-Iconnect-ViewAllBroadcast description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}
